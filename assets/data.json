@@ -1,0 +1,472 @@
+{
+  "criteres": {
+    "c_yeux": {
+      "nom": "Position des yeux",
+      "description": "Comment les yeux composés sont-ils positionnés sur la tête ?",
+      "options": {
+        "separes": "Yeux bien séparés, ne se touchent pas",
+        "touches": "Yeux se touchant ou presque (en contact sur le dessus de la tête)",
+        "touches_largement": "Yeux en contact sur une large surface"
+      }
+    },
+    "c_posture_ailes": {
+      "nom": "Posture des ailes au repos",
+      "description": "Comment l'insecte tient-il ses ailes quand il est posé ?",
+      "options": {
+        "etalees": "Ailes étendues horizontalement de chaque côté du corps",
+        "repliees": "Ailes repliées le long du corps, vers l'arrière",
+        "semi_etalees": "Ailes en position intermédiaire, partiellement ouvertes"
+      }
+    },
+    "c_forme_ailes": {
+      "nom": "Forme des ailes",
+      "description": "Quelle est la forme générale des ailes ?",
+      "options": {
+        "ailes_egales": "Ailes antérieures et postérieures de forme semblable (zygoptères)",
+        "ailes_inegales": "Ailes postérieures plus larges à la base que les antérieures (anisoptères)"
+      }
+    },
+    "c_couleur_corps": {
+      "nom": "Couleur dominante du corps",
+      "description": "Quelle est la couleur principale du corps (abdomen) ?",
+      "options": {
+        "bleu": "Bleu ou bleu-violet",
+        "rouge": "Rouge ou rouge-orangé",
+        "vert": "Vert métallique",
+        "brun": "Brun, bronze ou noirâtre",
+        "jaune": "Jaune ou jaune-verdâtre"
+      }
+    },
+    "c_taille": {
+      "nom": "Taille de l'insecte",
+      "description": "Quelle est la taille approximative de l'insecte (envergure) ?",
+      "options": {
+        "petit": "Petit (envergure < 4 cm, libellule-demoiselle ou naïade)",
+        "moyen": "Moyen (envergure 4–7 cm)",
+        "grand": "Grand (envergure > 7 cm, grande libellule)"
+      }
+    },
+    "c_habitat": {
+      "nom": "Habitat de prédilection",
+      "description": "Dans quel type de milieu l'insecte a-t-il été observé ?",
+      "options": {
+        "eaux_courantes": "Cours d'eau, ruisseaux, rivières",
+        "eaux_stagnantes": "Étangs, mares, marais, tourbières",
+        "eaux_mixtes": "Indifférent, s'adapte aux deux types de milieux"
+      }
+    },
+    "c_marquage": {
+      "nom": "Marquages caractéristiques",
+      "description": "Présence de marquages distinctifs sur le corps ou les ailes ?",
+      "options": {
+        "taches_ailes": "Taches ou bandes colorées sur les ailes",
+        "anneaux": "Anneaux colorés sur l'abdomen",
+        "uniforme": "Corps et ailes relativement uniformes (peu de marquages)",
+        "pruinescence": "Corps recouvert d'une pruinosité bleutée ou grisâtre"
+      }
+    }
+  },
+  "especes": [
+    {
+      "id": "calopteryx_splendens",
+      "nom_commun": "Caloptéryx éclatant",
+      "nom_scientifique": "Calopteryx splendens",
+      "ordre": "Zygoptera",
+      "famille": "Calopterygidae",
+      "description": "Grande demoiselle aux ailes ornées d'une large bande bleu-violet métallique chez le mâle. Corps bleu-vert métallique. La femelle a des ailes brunâtres uniformes. Fréquente les cours d'eau à courant modéré.",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Calopteryx_splendens_male.jpg/320px-Calopteryx_splendens_male.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Calopteryx_splendens_female.jpg/320px-Calopteryx_splendens_female.jpg"
+      ],
+      "traits": {
+        "c_yeux": ["separes"],
+        "c_posture_ailes": ["repliees"],
+        "c_forme_ailes": ["ailes_egales"],
+        "c_couleur_corps": ["bleu", "vert"],
+        "c_taille": ["moyen"],
+        "c_habitat": ["eaux_courantes"],
+        "c_marquage": ["taches_ailes"]
+      }
+    },
+    {
+      "id": "calopteryx_virgo",
+      "nom_commun": "Caloptéryx vierge",
+      "nom_scientifique": "Calopteryx virgo",
+      "ordre": "Zygoptera",
+      "famille": "Calopterygidae",
+      "description": "Demoiselle aux ailes entièrement colorées en bleu sombre chez le mâle (contrairement à C. splendens dont la bande n'est que partielle). Corps bleu-vert métallique. Préfère les cours d'eau rapides et bien oxygénés.",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Calopteryx_virgo_male_%28aka%29.jpg/320px-Calopteryx_virgo_male_%28aka%29.jpg"
+      ],
+      "traits": {
+        "c_yeux": ["separes"],
+        "c_posture_ailes": ["repliees"],
+        "c_forme_ailes": ["ailes_egales"],
+        "c_couleur_corps": ["bleu", "vert"],
+        "c_taille": ["moyen"],
+        "c_habitat": ["eaux_courantes"],
+        "c_marquage": ["taches_ailes"]
+      }
+    },
+    {
+      "id": "ischnura_elegans",
+      "nom_commun": "Agrion élégant",
+      "nom_scientifique": "Ischnura elegans",
+      "ordre": "Zygoptera",
+      "famille": "Coenagrionidae",
+      "description": "Petite demoiselle très commune. Le mâle a l'abdomen noir avec des segments bleus, dont un point bleu caractéristique sur le 8ème segment. La femelle peut être bleue, verte, beige ou rosée. S'accommode de presque tous les plans d'eau.",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Ischnura_elegans_male.jpg/320px-Ischnura_elegans_male.jpg"
+      ],
+      "traits": {
+        "c_yeux": ["separes"],
+        "c_posture_ailes": ["repliees"],
+        "c_forme_ailes": ["ailes_egales"],
+        "c_couleur_corps": ["bleu", "brun"],
+        "c_taille": ["petit"],
+        "c_habitat": ["eaux_stagnantes", "eaux_mixtes"],
+        "c_marquage": ["anneaux"]
+      }
+    },
+    {
+      "id": "coenagrion_puella",
+      "nom_commun": "Agrion jouvencelle",
+      "nom_scientifique": "Coenagrion puella",
+      "ordre": "Zygoptera",
+      "famille": "Coenagrionidae",
+      "description": "Petite demoiselle bleue très courante. Le mâle est bleu clair avec des marques noires caractéristiques sur l'abdomen, dont un dessin en forme de 'U' sur le 2ème segment. Fréquente les étangs, mares et canaux à végétation dense.",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Coenagrion_puella_mating.jpg/320px-Coenagrion_puella_mating.jpg"
+      ],
+      "traits": {
+        "c_yeux": ["separes"],
+        "c_posture_ailes": ["repliees"],
+        "c_forme_ailes": ["ailes_egales"],
+        "c_couleur_corps": ["bleu"],
+        "c_taille": ["petit"],
+        "c_habitat": ["eaux_stagnantes"],
+        "c_marquage": ["anneaux"]
+      }
+    },
+    {
+      "id": "pyrrhosoma_nymphula",
+      "nom_commun": "Petite nymphe au corps de feu",
+      "nom_scientifique": "Pyrrhosoma nymphula",
+      "ordre": "Zygoptera",
+      "famille": "Coenagrionidae",
+      "description": "Demoiselle rouge vif facilement reconnaissable. L'abdomen est rouge avec des bandes noires. L'une des premières demoiselles à apparaître au printemps. Fréquente les mares, étangs et cours d'eau lents.",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Pyrrhosoma_nymphula_male_%28aka%29.jpg/320px-Pyrrhosoma_nymphula_male_%28aka%29.jpg"
+      ],
+      "traits": {
+        "c_yeux": ["separes"],
+        "c_posture_ailes": ["repliees"],
+        "c_forme_ailes": ["ailes_egales"],
+        "c_couleur_corps": ["rouge"],
+        "c_taille": ["petit"],
+        "c_habitat": ["eaux_stagnantes", "eaux_courantes", "eaux_mixtes"],
+        "c_marquage": ["anneaux"]
+      }
+    },
+    {
+      "id": "lestes_sponsa",
+      "nom_commun": "Leste fiancé",
+      "nom_scientifique": "Lestes sponsa",
+      "ordre": "Zygoptera",
+      "famille": "Lestidae",
+      "description": "Demoiselle verte métallique qui se repose souvent avec les ailes légèrement écartées (posture caractéristique des lestidés). Fréquente les tourbières, mares et étangs à végétation émergente.",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Lestes_sponsa_male.jpg/320px-Lestes_sponsa_male.jpg"
+      ],
+      "traits": {
+        "c_yeux": ["separes"],
+        "c_posture_ailes": ["semi_etalees"],
+        "c_forme_ailes": ["ailes_egales"],
+        "c_couleur_corps": ["vert"],
+        "c_taille": ["petit"],
+        "c_habitat": ["eaux_stagnantes"],
+        "c_marquage": ["uniforme"]
+      }
+    },
+    {
+      "id": "sympetrum_striolatum",
+      "nom_commun": "Sympétrum fascié",
+      "nom_scientifique": "Sympetrum striolatum",
+      "ordre": "Anisoptera",
+      "famille": "Libellulidae",
+      "description": "Libellule rouge commune en fin d'été. Le mâle est rouge avec des côtes des ailes jaunes. La femelle et les immatures sont jaune-olive. Très plastique écologiquement, fréquente tous types de milieux aquatiques.",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Sympetrum_striolatum_male_Richard_Bartz.jpg/320px-Sympetrum_striolatum_male_Richard_Bartz.jpg"
+      ],
+      "traits": {
+        "c_yeux": ["touches"],
+        "c_posture_ailes": ["etalees"],
+        "c_forme_ailes": ["ailes_inegales"],
+        "c_couleur_corps": ["rouge", "jaune"],
+        "c_taille": ["moyen"],
+        "c_habitat": ["eaux_stagnantes", "eaux_mixtes"],
+        "c_marquage": ["uniforme"]
+      }
+    },
+    {
+      "id": "sympetrum_sanguineum",
+      "nom_commun": "Sympétrum rouge sang",
+      "nom_scientifique": "Sympetrum sanguineum",
+      "ordre": "Anisoptera",
+      "famille": "Libellulidae",
+      "description": "Libellule rouge intense. Le mâle a l'abdomen très renflé et rouge sang, avec les pattes noires (à la différence de S. striolatum). Fréquente les eaux stagnantes peu profondes avec végétation.",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Sympetrum_sanguineum_male_%28aka%29.jpg/320px-Sympetrum_sanguineum_male_%28aka%29.jpg"
+      ],
+      "traits": {
+        "c_yeux": ["touches"],
+        "c_posture_ailes": ["etalees"],
+        "c_forme_ailes": ["ailes_inegales"],
+        "c_couleur_corps": ["rouge"],
+        "c_taille": ["moyen"],
+        "c_habitat": ["eaux_stagnantes"],
+        "c_marquage": ["uniforme"]
+      }
+    },
+    {
+      "id": "libellula_depressa",
+      "nom_commun": "Libellule déprimée",
+      "nom_scientifique": "Libellula depressa",
+      "ordre": "Anisoptera",
+      "famille": "Libellulidae",
+      "description": "Libellule facilement reconnaissable à son abdomen très aplati et large. Le mâle adulte est bleu pruineux avec des taches jaunes sur les côtés, la femelle est jaune-brun. Taches sombres à la base de toutes les ailes.",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Libellula_depressa_male_%28aka%29.jpg/320px-Libellula_depressa_male_%28aka%29.jpg"
+      ],
+      "traits": {
+        "c_yeux": ["touches"],
+        "c_posture_ailes": ["etalees"],
+        "c_forme_ailes": ["ailes_inegales"],
+        "c_couleur_corps": ["bleu", "jaune", "brun"],
+        "c_taille": ["moyen"],
+        "c_habitat": ["eaux_stagnantes", "eaux_mixtes"],
+        "c_marquage": ["taches_ailes", "pruinescence"]
+      }
+    },
+    {
+      "id": "libellula_quadrimaculata",
+      "nom_commun": "Libellule à quatre taches",
+      "nom_scientifique": "Libellula quadrimaculata",
+      "ordre": "Anisoptera",
+      "famille": "Libellulidae",
+      "description": "Libellule brune reconnaissable aux quatre taches sombres caractéristiques sur les ailes (une à la jonction des cellules nodales). Corps brun-orangé. Fréquente les tourbières, étangs et mares.",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Libellula_quadrimaculata_male_%28aka%29.jpg/320px-Libellula_quadrimaculata_male_%28aka%29.jpg"
+      ],
+      "traits": {
+        "c_yeux": ["touches"],
+        "c_posture_ailes": ["etalees"],
+        "c_forme_ailes": ["ailes_inegales"],
+        "c_couleur_corps": ["brun", "jaune"],
+        "c_taille": ["moyen"],
+        "c_habitat": ["eaux_stagnantes"],
+        "c_marquage": ["taches_ailes"]
+      }
+    },
+    {
+      "id": "orthetrum_cancellatum",
+      "nom_commun": "Orthétrum réticulé",
+      "nom_scientifique": "Orthetrum cancellatum",
+      "ordre": "Anisoptera",
+      "famille": "Libellulidae",
+      "description": "Grande libellule bleue (mâle adulte) ou jaune avec stries noires (femelle et immatures). Le mâle devient bleu pruineux avec l'âge. Fréquente les grands plans d'eau dégagés.",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Orthetrum_cancellatum_male_%28aka%29.jpg/320px-Orthetrum_cancellatum_male_%28aka%29.jpg"
+      ],
+      "traits": {
+        "c_yeux": ["touches"],
+        "c_posture_ailes": ["etalees"],
+        "c_forme_ailes": ["ailes_inegales"],
+        "c_couleur_corps": ["bleu", "jaune"],
+        "c_taille": ["moyen"],
+        "c_habitat": ["eaux_stagnantes", "eaux_mixtes"],
+        "c_marquage": ["pruinescence", "uniforme"]
+      }
+    },
+    {
+      "id": "anax_imperator",
+      "nom_commun": "Anax empereur",
+      "nom_scientifique": "Anax imperator",
+      "ordre": "Anisoptera",
+      "famille": "Aeshnidae",
+      "description": "La plus grande libellule d'Europe. Le mâle a l'abdomen bleu vif avec une bande dorsale noire, le thorax vert. La femelle est verte. Vol puissant et territorial. Fréquente les grands étangs et lacs.",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Anax_imperator_male_2.jpg/320px-Anax_imperator_male_2.jpg"
+      ],
+      "traits": {
+        "c_yeux": ["touches_largement"],
+        "c_posture_ailes": ["etalees"],
+        "c_forme_ailes": ["ailes_inegales"],
+        "c_couleur_corps": ["bleu", "vert"],
+        "c_taille": ["grand"],
+        "c_habitat": ["eaux_stagnantes", "eaux_mixtes"],
+        "c_marquage": ["anneaux"]
+      }
+    },
+    {
+      "id": "aeshna_cyanea",
+      "nom_commun": "Aeschne bleue",
+      "nom_scientifique": "Aeshna cyanea",
+      "ordre": "Anisoptera",
+      "famille": "Aeshnidae",
+      "description": "Grande libellule aux taches bleu vif et vertes sur l'abdomen brun foncé. Le mâle a de grandes taches bleues, la femelle de plus petites taches vertes. Très commune, fréquente les étangs et mares en zone boisée.",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Aeshna_cyanea_male_Richard_Bartz.jpg/320px-Aeshna_cyanea_male_Richard_Bartz.jpg"
+      ],
+      "traits": {
+        "c_yeux": ["touches_largement"],
+        "c_posture_ailes": ["etalees"],
+        "c_forme_ailes": ["ailes_inegales"],
+        "c_couleur_corps": ["bleu", "vert", "brun"],
+        "c_taille": ["grand"],
+        "c_habitat": ["eaux_stagnantes", "eaux_mixtes"],
+        "c_marquage": ["anneaux"]
+      }
+    },
+    {
+      "id": "aeshna_grandis",
+      "nom_commun": "Grande aeschne",
+      "nom_scientifique": "Aeshna grandis",
+      "ordre": "Anisoptera",
+      "famille": "Aeshnidae",
+      "description": "Grande libellule au corps brun-ambre avec des taches bleues et jaunes. Les ailes sont teintées d'ambre. Espèce des tourbières et landes, moins commune que A. cyanea.",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Aeshna_grandis_male_%28aka%29.jpg/320px-Aeshna_grandis_male_%28aka%29.jpg"
+      ],
+      "traits": {
+        "c_yeux": ["touches_largement"],
+        "c_posture_ailes": ["etalees"],
+        "c_forme_ailes": ["ailes_inegales"],
+        "c_couleur_corps": ["brun", "jaune", "bleu"],
+        "c_taille": ["grand"],
+        "c_habitat": ["eaux_stagnantes"],
+        "c_marquage": ["taches_ailes", "anneaux"]
+      }
+    },
+    {
+      "id": "cordulegaster_boltonii",
+      "nom_commun": "Cordulégastre annelé",
+      "nom_scientifique": "Cordulegaster boltonii",
+      "ordre": "Anisoptera",
+      "famille": "Cordulegastridae",
+      "description": "Grande libellule noire et jaune très caractéristique. Le corps est noir avec des anneaux jaunes bien marqués. Les yeux sont verts et se touchent en un point. Espèce de ruisseaux forestiers.",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Cordulegaster_boltonii_male_%28aka%29.jpg/320px-Cordulegaster_boltonii_male_%28aka%29.jpg"
+      ],
+      "traits": {
+        "c_yeux": ["touches"],
+        "c_posture_ailes": ["etalees"],
+        "c_forme_ailes": ["ailes_inegales"],
+        "c_couleur_corps": ["brun", "jaune"],
+        "c_taille": ["grand"],
+        "c_habitat": ["eaux_courantes"],
+        "c_marquage": ["anneaux"]
+      }
+    },
+    {
+      "id": "gomphus_vulgatissimus",
+      "nom_commun": "Gomphe vulgaire",
+      "nom_scientifique": "Gomphus vulgatissimus",
+      "ordre": "Anisoptera",
+      "famille": "Gomphidae",
+      "description": "Libellule jaune et noire aux yeux bien séparés (caractère distinctif des gomphinés parmi les anisoptères). Abdomen élargi à l'extrémité. Se pose souvent sur le sol ou les pierres. Espèce des grands cours d'eau.",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Gomphus_vulgatissimus_male_%28aka%29.jpg/320px-Gomphus_vulgatissimus_male_%28aka%29.jpg"
+      ],
+      "traits": {
+        "c_yeux": ["separes"],
+        "c_posture_ailes": ["etalees"],
+        "c_forme_ailes": ["ailes_inegales"],
+        "c_couleur_corps": ["jaune", "brun"],
+        "c_taille": ["moyen"],
+        "c_habitat": ["eaux_courantes"],
+        "c_marquage": ["anneaux"]
+      }
+    },
+    {
+      "id": "cordulia_aenea",
+      "nom_commun": "Cordulie bronzée",
+      "nom_scientifique": "Cordulia aenea",
+      "ordre": "Anisoptera",
+      "famille": "Corduliidae",
+      "description": "Libellule au corps vert métallique bronzé, avec les yeux vert brillant. Les yeux se touchent largement. Se reconnaît à son vol rapide et patrouilleur au-dessus des étangs forestiers. Base des ailes légèrement teintée.",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Cordulia_aenea_male_%28aka%29.jpg/320px-Cordulia_aenea_male_%28aka%29.jpg"
+      ],
+      "traits": {
+        "c_yeux": ["touches_largement"],
+        "c_posture_ailes": ["etalees"],
+        "c_forme_ailes": ["ailes_inegales"],
+        "c_couleur_corps": ["vert"],
+        "c_taille": ["moyen"],
+        "c_habitat": ["eaux_stagnantes"],
+        "c_marquage": ["taches_ailes"]
+      }
+    },
+    {
+      "id": "platycnemis_pennipes",
+      "nom_commun": "Agrion à larges pattes",
+      "nom_scientifique": "Platycnemis pennipes",
+      "ordre": "Zygoptera",
+      "famille": "Platycnemididae",
+      "description": "Demoiselle reconnaissable à ses tibias postérieurs très dilatés et blanc crème, qui lui valent son nom. Corps blanc crème strié de noir. Fréquente les cours d'eau lents et les canaux.",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Platycnemis_pennipes_male_%28aka%29.jpg/320px-Platycnemis_pennipes_male_%28aka%29.jpg"
+      ],
+      "traits": {
+        "c_yeux": ["separes"],
+        "c_posture_ailes": ["repliees"],
+        "c_forme_ailes": ["ailes_egales"],
+        "c_couleur_corps": ["brun", "bleu"],
+        "c_taille": ["petit"],
+        "c_habitat": ["eaux_courantes", "eaux_mixtes"],
+        "c_marquage": ["uniforme"]
+      }
+    },
+    {
+      "id": "brachythemis_impartita",
+      "nom_commun": "Sympétrum méridional",
+      "nom_scientifique": "Sympetrum meridionale",
+      "ordre": "Anisoptera",
+      "famille": "Libellulidae",
+      "description": "Libellule rouge des régions méditerranéennes. Plus pâle que S. sanguineum, avec peu ou pas de noir sur l'abdomen. Fréquente les étangs et mares de basse altitude.",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Sympetrum_meridionale_male_%28aka%29.jpg/320px-Sympetrum_meridionale_male_%28aka%29.jpg"
+      ],
+      "traits": {
+        "c_yeux": ["touches"],
+        "c_posture_ailes": ["etalees"],
+        "c_forme_ailes": ["ailes_inegales"],
+        "c_couleur_corps": ["rouge"],
+        "c_taille": ["moyen"],
+        "c_habitat": ["eaux_stagnantes", "eaux_mixtes"],
+        "c_marquage": ["uniforme"]
+      }
+    },
+    {
+      "id": "crocothemis_erythraea",
+      "nom_commun": "Crocothémis écarlate",
+      "nom_scientifique": "Crocothemis erythraea",
+      "ordre": "Anisoptera",
+      "famille": "Libellulidae",
+      "description": "Libellule rouge vif très caractéristique, envahissante au nord. Le mâle est entièrement rouge écarlate, la femelle jaune-verdâtre. Corps aplati et large. Fréquente les eaux chaudes et ensoleillées.",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Crocothemis_erythraea_male_%28aka%29.jpg/320px-Crocothemis_erythraea_male_%28aka%29.jpg"
+      ],
+      "traits": {
+        "c_yeux": ["touches"],
+        "c_posture_ailes": ["etalees"],
+        "c_forme_ailes": ["ailes_inegales"],
+        "c_couleur_corps": ["rouge", "jaune"],
+        "c_taille": ["moyen"],
+        "c_habitat": ["eaux_stagnantes", "eaux_mixtes"],
+        "c_marquage": ["uniforme"]
+      }
+    }
+  ]
+}
